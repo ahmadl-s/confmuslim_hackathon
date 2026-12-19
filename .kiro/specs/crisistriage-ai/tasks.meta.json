@@ -1,0 +1,315 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Make the Nebius test call": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659271267
+      },
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659289973
+      },
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659403980
+      }
+    ],
+    "1.2 Scaffold the project and repository hygiene": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659271395
+      },
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659410961
+      },
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659925523
+      }
+    ],
+    "1.3 First deploy by pushing to `main`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659271531
+      },
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659932217
+      }
+    ],
+    "1.4 Write the shared contract in `lib/schema.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659271615
+      },
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659932933
+      }
+    ],
+    "2.1 Implement `lib/validateInput.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659271769
+      }
+    ],
+    "2.3 Implement `lib/normalize.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659271854
+      }
+    ],
+    "2.7 Implement `lib/extractor.ts` with `extractIncident(text)`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659271939
+      }
+    ],
+    "3.1 Implement `lib/board.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272138
+      }
+    ],
+    "3.4 Build `components/CardView.tsx` and a mock-data fixture (`lib/mock.ts`)": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272227
+      }
+    ],
+    "3.5 Build `components/InputPanel.tsx` and `components/PrivacyNotice.tsx`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272350
+      }
+    ],
+    "3.9 Build `components/ReliefBoard.tsx` and `app/page.tsx` with mock data": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272437
+      }
+    ],
+    "4.1 Build `components/FilterBar.tsx` and wire it into `ReliefBoard`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272523
+      }
+    ],
+    "5.1 Provisioning check and migration": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272646
+      }
+    ],
+    "5.2 Implement `lib/store.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272777
+      }
+    ],
+    "5.3 Add `GET /api/cards` and `PATCH /api/cards/[id]`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272868
+      }
+    ],
+    "5.4 Add the claim, release and resolve routes": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659272991
+      }
+    ],
+    "5.7 Implement rate limiting in `lib/rateLimit.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273073
+      }
+    ],
+    "5.9 Implement `POST /api/triage`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273169
+      }
+    ],
+    "5.12 Connect the front end to the real API": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273252
+      }
+    ],
+    "5.13 Build `components/ClaimDialog.tsx` and the claim, release and resolve buttons on `CardView`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273344
+      }
+    ],
+    "5.14 Add the card edit UI": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273478
+      }
+    ],
+    "6. Checkpoint - Live flow works end to end locally": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273565
+      }
+    ],
+    "7.1 Create `lib/samples.ts` with the sample messages": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273658
+      }
+    ],
+    "7.2 Write `scripts/compare-models.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273800
+      }
+    ],
+    "7.3 Add Saved_Results to `lib/samples.ts`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659273946
+      }
+    ],
+    "7.4 Add the fallback to `/api/triage`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274074
+      }
+    ],
+    "7.5 Wire the \"Load Sample Flood Alert\" button": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274159
+      }
+    ],
+    "7.8 Show the fallback notice": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274298
+      }
+    ],
+    "8.1 Add the error banner and \"Offline, retrying\" indicator": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274471
+      }
+    ],
+    "8.2 Responsive and accessibility pass": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274596
+      }
+    ],
+    "8.3 Add `scripts/check-secrets.ts` and `npm run check:secrets`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274686
+      }
+    ],
+    "8.4 Deploy by pushing to `main`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274777
+      }
+    ],
+    "8.5 End-to-end check on the deployed URL": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659274870
+      }
+    ],
+    "9. Checkpoint - Ready to freeze code": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659275011
+      }
+    ],
+    "10.1 Write `README.md`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659275098
+      }
+    ],
+    "10.2 Write `SUBMISSION.md` (text to paste into the form)": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659275178
+      }
+    ],
+    "10.3 Final secrets scan and final push": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659275264
+      }
+    ],
+    "11.1 Duplicate merging": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659275390
+      }
+    ],
+    "11.2 Supply-to-request matching": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659275478
+      }
+    ],
+    "11.3 Show matches and a map pin on `CardView`": [
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797659275561
+      }
+    ]
+  }
+}
