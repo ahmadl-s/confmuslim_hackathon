@@ -45,6 +45,11 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659932217
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797660903808
       }
     ],
     "1.4 Write the shared contract in `lib/schema.ts`": [
@@ -57,6 +62,11 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659932933
+      },
+      {
+        "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797660072747
       }
     ],
     "2.1 Implement `lib/validateInput.ts`": [
@@ -64,6 +74,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659271769
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797660921683
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797660991155
       }
     ],
     "2.3 Implement `lib/normalize.ts`": [
@@ -71,6 +91,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659271854
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797660922371
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797660991948
       }
     ],
     "2.7 Implement `lib/extractor.ts` with `extractIncident(text)`": [
@@ -78,6 +108,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659271939
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661005585
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661237389
       }
     ],
     "3.1 Implement `lib/board.ts`": [
@@ -85,6 +125,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272138
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661270761
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661479065
       }
     ],
     "3.4 Build `components/CardView.tsx` and a mock-data fixture (`lib/mock.ts`)": [
@@ -92,6 +142,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272227
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661271026
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661807835
       }
     ],
     "3.5 Build `components/InputPanel.tsx` and `components/PrivacyNotice.tsx`": [
@@ -99,6 +159,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272350
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661271124
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661479702
       }
     ],
     "3.9 Build `components/ReliefBoard.tsx` and `app/page.tsx` with mock data": [
@@ -106,6 +176,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272437
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661822891
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662148151
       }
     ],
     "4.1 Build `components/FilterBar.tsx` and wire it into `ReliefBoard`": [
@@ -113,6 +193,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272523
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662155026
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662328750
       }
     ],
     "5.1 Provisioning check and migration": [
@@ -120,6 +210,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272646
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662336275
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662653246
       }
     ],
     "5.2 Implement `lib/store.ts`": [
@@ -127,6 +227,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272777
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662660503
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662842201
       }
     ],
     "5.3 Add `GET /api/cards` and `PATCH /api/cards/[id]`": [
@@ -134,6 +244,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272868
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662849815
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797663552054
       }
     ],
     "5.4 Add the claim, release and resolve routes": [
@@ -141,6 +261,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659272991
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662850909
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797663295782
       }
     ],
     "5.7 Implement rate limiting in `lib/rateLimit.ts`": [
@@ -148,6 +278,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659273073
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662661374
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662841434
       }
     ],
     "5.9 Implement `POST /api/triage`": [
@@ -155,6 +295,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659273169
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662851720
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797663296542
       }
     ],
     "5.12 Connect the front end to the real API": [
@@ -162,6 +312,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659273252
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797663559364
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797664149513
       }
     ],
     "5.13 Build `components/ClaimDialog.tsx` and the claim, release and resolve buttons on `CardView`": [
@@ -169,6 +329,16 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659273344
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797664157455
+      },
+      {
+        "executionId": "46e739dc-917d-4332-9999-e82b64d9fba1",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797664641413
       }
     ],
     "5.14 Add the card edit UI": [
@@ -176,6 +346,11 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659273478
+      },
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797664158041
       }
     ],
     "6. Checkpoint - Live flow works end to end locally": [
@@ -309,6 +484,34 @@
         "executionId": "bc111f9e-5a0e-4e46-91f1-196756c2032a",
         "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
         "timestamp": 1797659275561
+      }
+    ],
+    "1. Setup and Nebius test call": [
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797660904017
+      }
+    ],
+    "2. Extraction pipeline": [
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797661237578
+      }
+    ],
+    "3. Card display and sorting (using mock data)": [
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662148354
+      }
+    ],
+    "4. Filters": [
+      {
+        "executionId": "25f902c9-7d5c-4516-9184-6c1fd3532c32",
+        "chatSessionId": "sess_6342dc97-0a25-4c0f-836a-ed0eab618468",
+        "timestamp": 1797662328919
       }
     ]
   }

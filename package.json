@@ -12,7 +12,8 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "test": "vitest --run",
-    "nebius:test": "tsx --env-file=.env.local scripts/nebius-test.ts"
+    "nebius:test": "tsx --env-file=.env.local scripts/nebius-test.ts",
+    "db:migrate": "tsx --env-file=.env.development.local scripts/migrate.ts"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.2",

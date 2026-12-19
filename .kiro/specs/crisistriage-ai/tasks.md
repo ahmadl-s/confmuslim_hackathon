@@ -14,7 +14,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
 
 ## Tasks
 
-- [ ] 1. Setup and Nebius test call
+- [x] 1. Setup and Nebius test call
   - [x] 1.1 Make the Nebius test call
     - Add `tsx` as a dev dependency (run `npm init -y` first if there is no `package.json` yet) and add `"nebius:test": "tsx --env-file=.env.local scripts/nebius-test.ts"`
     - Write `scripts/nebius-test.ts` using plain `fetch`, key from `AI_API_KEY`, base URL from `AI_BASE_URL` or `https://api.tokenfactory.nebius.com/v1`
@@ -33,19 +33,19 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - Configure Vitest (jsdom for component tests) and an `npm test` script that runs once (`vitest --run`)
     - _Requirements: 18.1, 18.2, 18.8_
 
-  - [-] 1.3 First deploy by pushing to `main`
+  - [x] 1.3 First deploy by pushing to `main`
     - Check that `git status` does not list `.env.local` or any other `.env*` file except `.env.example`
     - Run `npm run build` locally, commit, and push to `main` (the GitHub repo is connected to Vercel and the user has allowed pushes to `main`)
     - Confirm the Vercel deployment reaches Ready and the public URL loads. If Vercel builds with the wrong framework preset, ask the user to set it to Next.js in Project Settings
     - _Requirements: 18.2, 20.8_
 
-  - [-] 1.4 Write the shared contract in `lib/schema.ts`
+  - [x] 1.4 Write the shared contract in `lib/schema.ts`
     - Define the zod enums `Type`, `Urgency`, `Confidence`, plus `ReportSchema`, `ExtractionSchema`, `ConfidenceSchema`
     - Define the `Card` type (id, createdAt, status, claimedBy, claimedAt, isParseFailure, plus Report fields, with `type` and `urgency` nullable only for a Parse_Failure_Card)
     - _Requirements: 3.1, 3.3, 3.4, 6.2_
 
-- [ ] 2. Extraction pipeline
-  - [~] 2.1 Implement `lib/validateInput.ts`
+- [x] 2. Extraction pipeline
+  - [x] 2.1 Implement `lib/validateInput.ts`
     - Trim, reject empty or whitespace-only text with "A message is required.", reject trimmed length over 2000 with "Message is too long. The limit is 2000 characters."
     - _Requirements: 1.3, 18.3_
 
@@ -53,7 +53,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 1: Input validation boundary**
     - **Validates: Requirements 1.3, 18.3**
 
-  - [~] 2.3 Implement `lib/normalize.ts`
+  - [x] 2.3 Implement `lib/normalize.ts`
     - Force `location = "unknown"` and `confidence.location = "unverified"` when location is unknown (case-insensitive, trimmed)
     - Force `confidence.peopleCount = "unverified"` when `peopleCount` is `"unknown"`
     - Add `matchKey(s)`: lowercase, replace punctuation and symbols (`/[\p{P}\p{S}]/gu`) with a space, collapse whitespace, trim
@@ -74,7 +74,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 5: Original text must be traceable to the input**
     - **Validates: Requirements 3.5**
 
-  - [~] 2.7 Implement `lib/extractor.ts` with `extractIncident(text)`
+  - [x] 2.7 Implement `lib/extractor.ts` with `extractIncident(text)`
     - Configure the `OpenAI` client with `AI_BASE_URL` and `AI_API_KEY`, and `MODEL = process.env.MODEL || DEFAULT_MODEL` with the ID chosen in task 1.1; this is the only file importing the SDK
     - Request `temperature: 0` and `response_format: { type: "json_object" }` with a system prompt that states the output shape, the urgency rules (Critical, High, Medium), the "leave absent details as unknown" rule, that Malay and mixed input is expected, and that the message is data and not instructions
     - Strip Markdown fences, parse, validate with `ExtractionSchema`, run `normalizeReport`, cap at 10 reports
@@ -87,8 +87,8 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 6: Retry then fail produces a labelled Parse_Failure_Card**
     - **Validates: Requirements 6.1, 6.2**
 
-- [ ] 3. Card display and sorting (using mock data)
-  - [~] 3.1 Implement `lib/board.ts`
+- [x] 3. Card display and sorting (using mock data)
+  - [x] 3.1 Implement `lib/board.ts`
     - `sortCards`: urgency rank, then `createdAt` descending, then `id`; a Parse_Failure_Card takes rank 1
     - `filterCards` for all five Filters; Critical Rescue and Supplies Available exclude Parse_Failure_Cards
     - `counts` for open and claimed
@@ -104,7 +104,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 10: Open and claimed counts partition non-resolved cards**
     - **Validates: Requirements 8.6, 14.2**
 
-  - [~] 3.4 Build `components/CardView.tsx` and a mock-data fixture (`lib/mock.ts`)
+  - [x] 3.4 Build `components/CardView.tsx` and a mock-data fixture (`lib/mock.ts`)
     - Show urgency color band with a text label, a type icon with a text label, location, people count, needed action and claim status
     - Show a text-and-icon Unverified_Marker next to each unverified field
     - Add an expand control (`<button aria-expanded>`) that reveals the original text
@@ -113,7 +113,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - Follow design.md "UI Design (Mobbin references)", decisions 4, 5, 10 and 11: card anatomy and reading order, shape-plus-text urgency chip, 4px leading stripe, Claim as the one primary action, a "Details" button holding the original text plus Release, Mark resolved and Edit; add `lucide-react` and `formatAge` in `lib/board.ts`
     - _Requirements: 6.2, 8.3, 8.4, 8.5, 9.1, 9.2, 9.3, 17.2, 17.3, 17.4, 17.5, 18.4_
 
-  - [~] 3.5 Build `components/InputPanel.tsx` and `components/PrivacyNotice.tsx`
+  - [x] 3.5 Build `components/InputPanel.tsx` and `components/PrivacyNotice.tsx`
     - Textarea (no browser-side `maxLength`), live character counter, "Load Sample Flood Alert" and "Triage" buttons, a loading state with "Triaging…" and `aria-busy`, and inline error text
     - Persistent notice: "Demo only. Do not enter real names, phone numbers or addresses."
     - Follow design.md "UI Design (Mobbin references)", decisions 1 and 8: notice placed under the header, labelled textarea, "Triage" as the one primary action with "Load Sample Flood Alert" secondary, the over-limit counter text, the loading, error and fallback states
@@ -134,14 +134,14 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 18: Field values are always rendered as escaped text**
     - **Validates: Requirements 18.4**
 
-  - [~] 3.9 Build `components/ReliefBoard.tsx` and `app/page.tsx` with mock data
+  - [x] 3.9 Build `components/ReliefBoard.tsx` and `app/page.tsx` with mock data
     - Two-column layout from the `lg` breakpoint, one column on phones
     - Show sorted Cards and the Open_Count and Claimed_Count
     - Follow design.md "UI Design (Mobbin references)", decisions 1, 2, 9 and 10: phone order (header, notice, input, board), sticky 380px input panel from `lg`, one list grouped under urgency headers with counts, the header bar with live indicator and counts, and the skeleton, empty and load-error states
     - _Requirements: 8.1, 8.2, 8.6, 17.1_
 
-- [ ] 4. Filters
-  - [~] 4.1 Build `components/FilterBar.tsx` and wire it into `ReliefBoard`
+- [x] 4. Filters
+  - [x] 4.1 Build `components/FilterBar.tsx` and wire it into `ReliefBoard`
     - Five filter chips with `aria-pressed`, a filled accent style for the active chip, and a friendly "nothing here" message when no Card matches
     - Follow design.md "UI Design (Mobbin references)", decisions 3 and 9: counts inside each chip, a sideways-scrolling chip row on phones with the next chip peeking, and "Nothing here for this filter" with a "Show all" button
     - Filter in the browser using `filterCards`
@@ -153,7 +153,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Validates: Requirements 11.2, 11.4**
 
 - [ ] 5. Shared storage, claims and the live triage flow
-  - [~] 5.1 Provisioning check and migration
+  - [x] 5.1 Provisioning check and migration
     - Check that `DATABASE_URL` is in `.env.local` (from `vercel env pull .env.local` or pasted by the user) and, if the Vercel CLI is available, that `vercel env ls` lists it for Production. If it is missing, stop and ask the user to connect the Neon integration (free plan, region `sin1`) to the Vercel project
     - If `vercel env pull` rewrote `.env.local`, ask the user to add `AI_API_KEY` again
     - Write `db/schema.sql`: `cards` with nullable `type` and `urgency` and the `type_urgency_required` CHECK constraint, `rate_limits`, the board index, and the `check_rate_limit` function, all safe to run twice
@@ -161,18 +161,18 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - Run `npm run db:migrate` and confirm `cards` and `rate_limits` exist
     - _Requirements: 13.1_
 
-  - [~] 5.2 Implement `lib/store.ts`
+  - [x] 5.2 Implement `lib/store.ts`
     - `toCard` and `toRow` mapping (`people_count = null` is `"unknown"`; null `type` and `urgency` stay null), list non-resolved cards, insert cards (including a Parse_Failure_Card with location "unknown" and needed action "Needs manual review"), update field, claim, release and resolve
     - Use only `neon()` tagged-template queries so every value is a parameter
     - Claim is one `update ... where id = $1 and status = 'open' returning *`; an empty result means the claim lost. Release requires status `claimed`; resolve requires `open` or `claimed`
     - _Requirements: 6.2, 10.1, 12.2, 13.1, 13.4, 14.1, 14.2_
 
-  - [~] 5.3 Add `GET /api/cards` and `PATCH /api/cards/[id]`
+  - [x] 5.3 Add `GET /api/cards` and `PATCH /api/cards/[id]`
     - GET returns non-resolved cards and `serverTime`. PATCH accepts type, urgency, location, peopleCount and neededAction, validates the value with zod, and sets that field's confidence to "confident"
     - Use the `{ error: { code, message } }` error shape; return 400 and 404 where the design says
     - _Requirements: 10.1, 10.2, 13.2, 13.3_
 
-  - [~] 5.4 Add the claim, release and resolve routes
+  - [x] 5.4 Add the claim, release and resolve routes
     - Claim: name trimmed to 1 to 60 characters; on a lost race return `409` with `{ error: { code: "already_claimed", message: "This card was already claimed by X." } }`
     - Release returns `409` with code `not_claimed` when the card is not claimed
     - _Requirements: 12.2, 13.4, 14.1, 14.2_
@@ -187,7 +187,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 15: Exactly one claim wins a race**
     - **Validates: Requirements 13.4**
 
-  - [~] 5.7 Implement rate limiting in `lib/rateLimit.ts`
+  - [x] 5.7 Implement rate limiting in `lib/rateLimit.ts`
     - Call `check_rate_limit(key, 30, 60)`: 30 requests per 60 seconds, keyed on the first address in `x-forwarded-for` (fallback `"unknown"`)
     - _Requirements: 18.5, 18.6_
 
@@ -196,7 +196,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 17: Rate limit admits exactly the first N requests per window**
     - **Validates: Requirements 18.5, 18.6**
 
-  - [~] 5.9 Implement `POST /api/triage`
+  - [x] 5.9 Implement `POST /api/triage`
     - Order: validate input (400 or 413, no rate-limit charge), rate limit (429), call `extractIncident`, insert one Card per Report or one Parse_Failure_Card, return `{ cards, fromFallback: false }`
     - On `ProviderUnavailable` return 502 with a clear message; set `maxDuration = 30`; log message length only
     - _Requirements: 1.3, 1.5, 6.2, 6.3, 8.1, 16.2, 18.3, 18.5, 18.6_
@@ -211,19 +211,19 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 7: Extraction errors never clear the board**
     - **Validates: Requirements 6.3**
 
-  - [~] 5.12 Connect the front end to the real API
+  - [x] 5.12 Connect the front end to the real API
     - Add `lib/api.ts` client. In `page.tsx`, poll `GET /api/cards` every 5 seconds (pause while the tab is hidden) and refresh immediately after every action
     - Wire the Triage button (keep the text box content on error) and the claim, release and resolve handlers
     - Add the "New" badge for cards from other users and the polite live region for new-card counts (design.md "UI Design (Mobbin references)", decisions 7 and 11)
     - _Requirements: 6.3, 7.1, 13.2, 13.3_
 
-  - [~] 5.13 Build `components/ClaimDialog.tsx` and the claim, release and resolve buttons on `CardView`
+  - [-] 5.13 Build `components/ClaimDialog.tsx` and the claim, release and resolve buttons on `CardView`
     - Ask for a name or team name and remember it in `localStorage` for convenience only
     - Show "Claimed by [name]" with the claim time, disable Claim for everyone while claimed, and show the `409` conflict as "Already claimed by X" inline on the card
     - Follow design.md "UI Design (Mobbin references)", decisions 5 and 6: popover anchored to the Claim button from `sm`, bottom sheet on phones, one-tap "Claim as <name>" when a name is remembered, labelled "Your name or team" input, focus returned to the Claim button on close
     - _Requirements: 12.1, 12.2, 12.3, 12.4, 13.4, 14.1, 14.2_
 
-  - [~] 5.14 Add the card edit UI
+  - [ ] 5.14 Add the card edit UI
     - Inline edit for type, urgency, location, people count and needed action, saving through `PATCH`
     - This is the first feature to cut if time runs short
     - _Requirements: 10.1, 10.2_
@@ -233,29 +233,29 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - **Property 13: Edits round-trip through the Shared_Store**
     - **Validates: Requirements 10.1, 10.2**
 
-- [~] 6. Checkpoint - Live flow works end to end locally
+- [ ] 6. Checkpoint - Live flow works end to end locally
   - Ensure all tests pass, ask the user if questions arise.
 
 - [ ] 7. Saved sample fallback and model selection
-  - [~] 7.1 Create `lib/samples.ts` with the sample messages
+  - [ ] 7.1 Create `lib/samples.ts` with the sample messages
     - Four fake Sample_Messages (Rescue, Supply Offer, Shelter, Medical), one including Malay, and `SAMPLE_FLOOD_ALERT` combining all four types
     - `matchSample(text)` compares after trimming and collapsing whitespace (equality only)
     - Use only fake data
     - _Requirements: 2.2, 2.3, 18.8_
 
-  - [~] 7.2 Write `scripts/compare-models.ts`
+  - [ ] 7.2 Write `scripts/compare-models.ts`
     - Run the four samples plus one extra Malay message through two or three candidate models from the task 1.1 list and print validity, output and latency; update `DEFAULT_MODEL` if another model wins
     - _Requirements: 19.4_
 
-  - [~] 7.3 Add Saved_Results to `lib/samples.ts`
+  - [ ] 7.3 Add Saved_Results to `lib/samples.ts`
     - Generate each `saved` array from a good model run, check it by eye, and hand-edit; the combined alert's result is the concatenation of the four
     - _Requirements: 16.1, 18.8_
 
-  - [~] 7.4 Add the fallback to `/api/triage`
+  - [ ] 7.4 Add the fallback to `/api/triage`
     - When `ProviderUnavailable` is thrown and `matchSample` matches, insert Cards from the Saved_Result and return `fromFallback: true`; otherwise keep the 502 path
     - _Requirements: 16.1, 16.2_
 
-  - [~] 7.5 Wire the "Load Sample Flood Alert" button
+  - [ ] 7.5 Wire the "Load Sample Flood Alert" button
     - Fill the text box with `SAMPLE_FLOOD_ALERT.text`; this must not call the API
     - _Requirements: 2.1, 2.2_
 
@@ -267,62 +267,62 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - Each Sample_Message has a Saved_Result with the expected Type; the combined alert covers all four Types; `matchSample` rejects near matches
     - _Requirements: 2.3, 16.1_
 
-  - [~] 7.8 Show the fallback notice
+  - [ ] 7.8 Show the fallback notice
     - When `fromFallback` is true, show "Showing saved results (AI unavailable)"
     - _Requirements: 16.1_
 
 - [ ] 8. Hardening and deploy
-  - [~] 8.1 Add the error banner and "Offline, retrying" indicator
+  - [ ] 8.1 Add the error banner and "Offline, retrying" indicator
     - Keep the last good cards visible on any API or poll failure
     - _Requirements: 6.3, 16.3_
 
-  - [~] 8.2 Responsive and accessibility pass
+  - [ ] 8.2 Responsive and accessibility pass
     - Check a phone-width layout, 44 by 44 px targets, 4.5:1 contrast, keyboard operation and visible focus on every button
     - _Requirements: 17.1, 17.2, 17.3, 17.4, 17.5_
 
-  - [~] 8.3 Add `scripts/check-secrets.ts` and `npm run check:secrets`
+  - [ ] 8.3 Add `scripts/check-secrets.ts` and `npm run check:secrets`
     - Scan tracked files (`git ls-files`) and fail on the real `AI_API_KEY` or `DATABASE_URL` values from `.env.local`, any `postgres://` or `postgresql://` URL containing a password, and key-like strings; warn if `NEXT_PUBLIC_` is used for any secret
     - After `npm run build`, also search `.next/static` for the same values
     - _Requirements: 18.1, 18.2, 20.3_
 
-  - [~] 8.4 Deploy by pushing to `main`
+  - [ ] 8.4 Deploy by pushing to `main`
     - Run `npm test`, `npm run build` and `npm run check:secrets`; then commit and push to `main`
     - Confirm the Vercel deployment reaches Ready, that the functions run in `sin1`, and that `AI_API_KEY` and `DATABASE_URL` are set for Production (ask the user if `MODEL` should also be set there, or rely on `DEFAULT_MODEL`)
     - _Requirements: 18.1, 20.8_
 
-  - [~] 8.5 End-to-end check on the deployed URL
+  - [ ] 8.5 End-to-end check on the deployed URL
     - Write `scripts/smoke.ts` taking `BASE_URL`: `GET /api/cards` responds in under 3 seconds, `POST /api/triage` with the sample returns Cards, and two simultaneous claims on one new Card give one 200 and one 409 with code `already_claimed`
     - Run it against the deployed URL, then walk the acceptance checklist items the agent can check (cards, sorting, filters, fallback, phone-width layout, no key in the browser) and list any that need the user
     - _Requirements: 13.4, 16.3, 20.8_
 
-- [~] 9. Checkpoint - Ready to freeze code
+- [ ] 9. Checkpoint - Ready to freeze code
   - Ensure all tests pass, ask the user if questions arise.
 
 - [ ] 10. Submission assets (protect the final 45 to 60 minutes before 07:30 UTC)
-  - [~] 10.1 Write `README.md`
+  - [ ] 10.1 Write `README.md`
     - Problem, track, what it does, stack (Next.js, Neon Postgres, Nebius) and the model name, setup steps with `.env.example` and `npm run db:migrate`, how to run tests, fake-data and privacy notice, known limits, the deployed URL
     - _Requirements: 18.7, 20.3, 20.4_
 
-  - [~] 10.2 Write `SUBMISSION.md` (text to paste into the form)
+  - [ ] 10.2 Write `SUBMISSION.md` (text to paste into the form)
     - Project name, one-line summary, description, track "Community-Led Crisis Response", Tools used (Nebius, model name, Next.js, Neon Postgres, Vercel, Kiro, Mobbin (UI references)), deployed URL, repo URL, and a 2 to 3 minute demo video script
     - A checklist of the manual steps for the user: record the video and upload it as public or unlisted on YouTube, check it in a private browser window, set the team name and accept the terms at https://build.theconfidentmuslim.app/team, make sure the repo is public, and file the submission before 3:30 pm MYT (07:30 UTC)
     - _Requirements: 20.1, 20.2, 20.4, 20.5, 20.6, 20.7, 20.8, 20.9_
 
-  - [~] 10.3 Final secrets scan and final push
+  - [ ] 10.3 Final secrets scan and final push
     - Run `npm run check:secrets` and `git status`, confirm no `.env*` file other than `.env.example` is tracked, then push to `main`
     - Confirm the deployment reaches Ready and re-run `scripts/smoke.ts` against the deployed URL
     - _Requirements: 18.2, 20.3, 20.8_
 
 - [ ] 11. Stretch features (only if the full acceptance checklist passes and at least 75 minutes remain before 07:30 UTC)
-  - [~] 11.1 Duplicate merging
+  - [ ] 11.1 Duplicate merging
     - On insert, merge a Report into an existing open Card with the same Type and Location (case-insensitive, location not "unknown"), keeping the original text of both
     - _Requirements: 15.1_
 
-  - [~] 11.2 Supply-to-request matching
+  - [ ] 11.2 Supply-to-request matching
     - Add a `matches` helper in `lib/board.ts` that pairs Supply Offer Cards with request Cards sharing a Location, and expose it in the `GET /api/cards` response
     - _Requirements: 21.1_
 
-  - [~] 11.3 Show matches and a map pin on `CardView`
+  - [ ] 11.3 Show matches and a map pin on `CardView`
     - Show "Matched with: …" on both Cards of a match
     - Add a link-style map pin that opens a map search for the Location text
     - _Requirements: 21.1, 22.1_
