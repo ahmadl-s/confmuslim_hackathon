@@ -217,7 +217,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
     - Add the "New" badge for cards from other users and the polite live region for new-card counts (design.md "UI Design (Mobbin references)", decisions 7 and 11)
     - _Requirements: 6.3, 7.1, 13.2, 13.3_
 
-  - [-] 5.13 Build `components/ClaimDialog.tsx` and the claim, release and resolve buttons on `CardView`
+  - [x] 5.13 Build `components/ClaimDialog.tsx` and the claim, release and resolve buttons on `CardView`
     - Ask for a name or team name and remember it in `localStorage` for convenience only
     - Show "Claimed by [name]" with the claim time, disable Claim for everyone while claimed, and show the `409` conflict as "Already claimed by X" inline on the card
     - Follow design.md "UI Design (Mobbin references)", decisions 5 and 6: popover anchored to the Claim button from `sm`, bottom sheet on phones, one-tap "Claim as <name>" when a name is remembered, labelled "Your name or team" input, focus returned to the Claim button on close
@@ -299,7 +299,7 @@ Tasks marked `*` are optional tests. The Notes section lists which ones to keep 
   - Ensure all tests pass, ask the user if questions arise.
 
 - [ ] 10. Submission assets (protect the final 45 to 60 minutes before 07:30 UTC)
-  - [ ] 10.1 Write `README.md`
+  - [x] 10.1 Write `README.md`
     - Problem, track, what it does, stack (Next.js, Neon Postgres, Nebius) and the model name, setup steps with `.env.example` and `npm run db:migrate`, how to run tests, fake-data and privacy notice, known limits, the deployed URL
     - _Requirements: 18.7, 20.3, 20.4_
 

@@ -33,3 +33,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# demo video assets
+/demo-video/
+*.mp4
+*.webm
+*.mov
+*.wav
